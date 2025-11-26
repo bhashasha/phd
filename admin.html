@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel | Blog Manager – Bhanu Shankar Sharma</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Basic admin panel to add blog posts for your PhD services website.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <div class="logo">
+      Admin Panel
+      <span>Bhanu Shankar Sharma – Blog Manager</span>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle-btn" id="themeToggle">Dark Mode</button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <h1>Admin – Blog Management</h1>
+    <p>Login and add new blog posts for the public Blog page.</p>
+  </div>
+</section>
+
+<section class="section">
+
+  <div id="adminLoginBox" class="admin-box admin-login">
+    <h2>Login</h2>
+    <p style="font-size:13px;margin-bottom:10px;">Enter your admin credentials.</p>
+    <form id="adminLoginForm">
+      <label>Username</label><br>
+      <input type="text" name="username" required><br>
+      <label>Password</label><br>
+      <input type="password" name="password" required><br>
+      <button type="submit" class="button-primary" style="margin-top:10px;">Login</button>
+    </form>
+    <p style="font-size:11px;margin-top:8px;opacity:0.7;">(Configured as admin / 12345)</p>
+  </div>
+
+  <div id="adminArea" class="admin-box" style="display:none;">
+    <h2>New Blog Post</h2>
+    <form id="newPostForm" style="margin-top:10px;">
+      <label>Title</label><br>
+      <input type="text" name="postTitle" required style="width:100%;padding:9px;margin-bottom:10px;border-radius:8px;border:1px solid #ccc;"><br>
+
+      <label>Date (optional)</label><br>
+      <input type="text" name="postDate" placeholder="Example: 26 Nov 2025" style="width:100%;padding:9px;margin-bottom:10px;border-radius:8px;border:1px solid #ccc;"><br>
+
+      <label>Content</label><br>
+      <textarea name="postContent" rows="6" required style="width:100%;padding:9px;margin-bottom:10px;border-radius:8px;border:1px solid #ccc;"></textarea><br>
+
+      <button type="submit" class="button-primary">Save Post</button>
+    </form>
+
+    <hr style="margin:18px 0; opacity:0.4;">
+
+    <div class="admin-posts-list">
+      <h3>Existing Posts</h3>
+      <div id="adminPostsList" style="margin-top:8px;"></div>
+    </div>
+
+    <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">
+      <button id="clearPosts" class="button-primary" style="background:#a30000;">Clear All Posts</button>
+      <button id="adminLogout" class="button-primary" style="background:#555;">Logout</button>
+    </div>
+  </div>
+
+</section>
+
+<a href="https://wa.me/919001522068" class="whatsapp-float" target="_blank">
+  <span>💬</span>
+</a>
+
+<footer>
+  <div class="footer-inner">
+    <div>© <span id="year"></span> Admin – Bhanu Shankar Sharma.</div>
+    <div>Local browser-based admin panel (for personal use).</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+<script src="main.js"></script>
+</body>
+</html>

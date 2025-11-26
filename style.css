@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PhD Thesis Help | Bhanu Shankar Sharma – Funky Edition</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Funky PhD thesis writing, research papers, data analysis, plagiarism removal, assignments and PPTs.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    /* FUNKY REDESIGN CSS – Vibrant, Animated, Playful but Professional */
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f0f4ff, #e0eaff); /* Soft blue gradient for light mode */
+      color: #333;
+      line-height: 1.6;
+      overflow-x: hidden;
+      transition: background 0.3s ease;
+    }
+
+    body.dark {
+      background: linear-gradient(135deg, #1a1f3a, #2c3359); /* Deep space vibe for dark mode */
+      color: #e0eaff;
+    }
+
+    /* Funky Animations */
+    @keyframes funkyBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    @keyframes glowPulse {
+      0% { text-shadow: 0 0 5px rgba(255, 0, 255, 0.5); }
+      50% { text-shadow: 0 0 15px rgba(255, 0, 255, 0.8); }
+      100% { text-shadow: 0 0 5px rgba(255, 0, 255, 0.5); }
+    }
+
+    /* Header – Neon Gradient with Hover Effects */
+    header {
+      background: linear-gradient(135deg, #ff00ea, #00d4ff); /* Funky pink-cyan gradient */
+      padding: 15px 25px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+      animation: glowPulse 2s infinite;
+    }
+
+    .nav-container {
+      max-width: 1300px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo {
+      color: #fff;
+      font-size: 24px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logo::before {
+      content: "🚀"; /* Funky emoji for logo */
+      font-size: 28px;
+    }
+
+    .logo span {
+      font-size: 12px;
+      opacity: 0.9;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+    }
+
+    nav ul li a {
+      color: #fff;
+      font-weight: 600;
+      font-size: 15px;
+      transition: transform 0.3s, color 0.3s;
+    }
+
+    nav ul li a:hover {
+      transform: scale(1.1);
+      color: #ffeb3b; /* Yellow glow on hover */
+    }
+
+    .nav-cta {
+      background: #ffeb3b;
+      color: #ff00ea;
+      border: none;
+      border-radius: 30px;
+      padding: 10px 20px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .nav-cta:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px rgba(255, 235, 59, 0.8);
+    }
+
+    /* Hero – Animated Entrance */
+    .page-hero {
+      background: linear-gradient(135deg, #00d4ff, #ff00ea);
+      padding: 80px 25px;
+      color: #fff;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .page-hero::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255,255,255,0.2), transparent);
+      animation: rotateBg 20s linear infinite;
+    }
+
+    @keyframes rotateBg {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .page-hero-inner {
+      max-width: 900px;
+      margin: auto;
+      animation: funkyBounce 1.5s infinite;
+    }
+
+    .page-hero h1 {
+      font-size: 42px;
+      font-weight: 700;
+      margin-bottom: 15px;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+
+    .page-hero p {
+      font-size: 18px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    /* Sections – Card Grid with Hover Pop */
+    .section {
+      max-width: 1300px;
+      margin: 50px auto;
+      padding: 0 25px;
+    }
+
+    h2 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: #ff00ea;
+      text-align: center;
+      animation: glowPulse 2s infinite;
+    }
+
+    body.dark h2 {
+      color: #00d4ff;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 10px 30px rgba(255, 0, 234, 0.4); /* Pink glow */
+    }
+
+    .card strong {
+      font-size: 18px;
+      color: #00d4ff;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    body.dark .card {
+      background: #242a4a;
+      box-shadow: 0 6px 25px rgba(0,0,0,0.5);
+    }
+
+    body.dark .card strong {
+      color: #ffeb3b;
+    }
+
+    /* Footer – Simple Funky */
+    footer {
+      background: linear-gradient(135deg, #ff00ea, #00d4ff);
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    /* Add this to all pages for consistency */
+    /* For forms, buttons, etc., add similar funky styles */
+
+    /* Example for Contact Form */
+    .contact-form input, .contact-form textarea {
+      border: 2px solid #ff00ea;
+      border-radius: 15px;
+      padding: 12px;
+      transition: border-color 0.3s;
+    }
+
+    .contact-form input:focus, .contact-form textarea:focus {
+      border-color: #00d4ff;
+      box-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+    }
+
+    /* Dark Mode Adjustments */
+    body.dark .contact-form input, body.dark .contact-form textarea {
+      background: #1a1f3a;
+      color: #e0eaff;
+      border-color: #00d4ff;
+    }
+
+    /* WhatsApp Float Button – Animated */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: #fff;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      box-shadow: 0 4px 15px rgba(37, 211, 102, 0.5);
+      transition: transform 0.3s;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1) rotate(10deg);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .nav-container {
+        flex-direction: column;
+        gap: 10px;
+      }
+      nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Redesigned Index Page as Example – Apply similar structure to other pages -->
+
+<header>
+  <div class="nav-container">
+    <div class="logo">
+      Bhanu Shankar Sharma
+      <span>PhD & Academic Writing Services – Funky Style!</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="about.html"><i class="fas fa-user"></i> About</a></li>
+        <li><a href="services.html"><i class="fas fa-briefcase"></i> Services</a></li>
+        <li><a href="subjects.html"><i class="fas fa-book"></i> Subjects</a></li>
+        <li><a href="process-faq.html"><i class="fas fa-question-circle"></i> Process & FAQ</a></li>
+        <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+      </ul>
+    </nav>
+    <button class="nav-cta" onclick="window.location.href='https://wa.me/919001522068'">
+      WhatsApp Now <i class="fab fa-whatsapp"></i>
+    </button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <h1>PhD Thesis Writing & Research Support 🚀</h1>
+    <p>
+      Get funky, end-to-end academic assistance for research scholars – from topic selection to full thesis, data analysis, and more! All customized with a dash of fun and professionalism.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Why Choose Us? 🌟</h2>
+  <div class="card-grid">
+    <div class="card">
+      <strong>Personalized Vibes</strong>
+      <p>Your topic gets a unique, funky twist tailored to your university guidelines.</p>
+    </div>
+    <div class="card">
+      <strong>Super Fast Delivery</strong>
+      <p>Chapter-by-chapter magic with quick revisions and zero boredom.</p>
+    </div>
+    <div class="card">
+      <strong>Ethical & Fun Support</strong>
+      <p>Guidance that's ethical, engaging, and helps you shine in vivas!</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Core Services 🎉</h2>
+  <div class="card-grid">
+    <div class="card">
+      <strong>PhD Topic & Synopsis</strong>
+      <p>Pick a cool topic and craft a killer synopsis.</p>
+    </div>
+    <div class="card">
+      <strong>Full Thesis Writing</strong>
+      <p>From intro to conclusion – with flair!</p>
+    </div>
+    <div class="card">
+      <strong>Data Analysis</strong>
+      <p>SPSS/Excel wizardry with charts that pop.</p>
+    </div>
+    <div class="card">
+      <strong>Plagiarism Zap</strong>
+      <p>Remove plagiarism like a pro gamer.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div>© <span id="year"></span> Bhanu Shankar Sharma – Funky PhD Services. All rights reserved.</div>
+    <div>Academic fun only – follow your uni rules! 📚</div>
+  </div>
+</footer>
+
+<a href="https://wa.me/919001522068" class="whatsapp-float" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  // Add dark mode toggle if needed from original JS
+</script>
+
+<!-- To apply to other pages: Copy the <style> block to each HTML or link to a new style.css. Update content with icons/emojis for funkiness. For JS files like main.js, keep as is or add animations. -->
+</body>
+</html>
